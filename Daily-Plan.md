@@ -40,7 +40,7 @@ Plan items are ordinary follow-ups: resolve them with `holocron resolve`, or
 An item left unfinished when a new plan starts drops off the plan but stays
 open, so it still appears in `holocron list --open` (marked
 `planned <day>`) and in the "Still open" and "Coming up" report sections.
-There, `--why` says which plan it came from.
+There, `--explain` (or `w` in the archive) says which plan it came from.
 
 To keep working on it, carry it over. It keeps its number and history:
 

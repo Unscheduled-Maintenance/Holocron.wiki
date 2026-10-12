@@ -61,6 +61,10 @@ headings), using a dark or light palette to match your terminal. List rows
 show the text as typed. Raw HTML is never interpreted, so text such as
 `Vec<T>` or `<script>` is always shown.
 
+When you have a [daily plan](Daily-Plan), it's pinned under the header,
+with done items struck through and ticked (`✓`), and a count for the next
+plan. It's hidden in very small terminals.
+
 Active filters are always written out in the header (`project: AWS`,
 `tag: #security`), the selected row has a `▌` marker, and open items say
 `open`, so nothing depends on colour alone.

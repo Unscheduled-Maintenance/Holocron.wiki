@@ -44,6 +44,13 @@ holocron list --open                           # anything to close?
 Fix up anything you'd want in the weekly update: change a type, add a
 `staff` mark, resolve what's done.
 
+Then write down what you'll do next. It's what you'd say at standup, and
+it's waiting for you in the morning (see [Daily plan](Daily-Plan)):
+
+```bash
+holocron plan --carry 42 "Pen test remediation" "Review the ARM quota request"
+```
+
 ## Weekly: the staff update
 
 ```bash

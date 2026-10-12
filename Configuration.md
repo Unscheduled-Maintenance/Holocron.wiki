@@ -42,6 +42,7 @@ database = "~/holocron/holocron.db"   # example; default is the platform locatio
 editor = "code --wait"       # example; overrides $VISUAL / $EDITOR for Holocron
 week_start = "monday"        # or "sunday"
 clock = "24h"                # or "12h"
+work_days = ["mon", "tue", "wed", "thu", "fri"]  # the "next working day" for plans
 
 [capture]
 shorthand = true             # +project / #tag parsing
@@ -84,6 +85,7 @@ silently do nothing.
 | Section | More detail |
 |---|---|
 | `[capture]`, `[type_aliases]` | [Capturing entries](Capturing-Entries) |
+| `work_days` | [Daily plan](Daily-Plan) |
 | `[reports]` | [Reports](Reports) |
 | `[tui]` | [The interactive archive](Interactive-Archive) |
 | `[git]` | [Git import](Git-Import) |

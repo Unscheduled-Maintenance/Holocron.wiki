@@ -17,6 +17,7 @@ routines Holocron is built around.
 | [Browsing and searching](Browsing-and-Searching) | Listings, date ranges, filters and search syntax. |
 | [Editing and resolving](Editing-and-Resolving) | Editing, report marks, resolving problems and follow-ups, deleting. |
 | [Projects and tags](Projects-and-Tags) | Projects, aliases, repository paths, renaming tags. |
+| [Daily plan](Daily-Plan) | Planning the next working day, carrying items over, the plan panel. |
 | [Reports](Reports) | Day, week, staff, one-on-one and quarterly reports, and how items are chosen. |
 | [The interactive archive](Interactive-Archive) | The TUI and every key. |
 | [Workflows](Workflows) | Suggested daily, weekly and quarterly routines. |

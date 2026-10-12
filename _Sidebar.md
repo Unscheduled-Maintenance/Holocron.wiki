@@ -10,6 +10,7 @@
 - [Browsing and searching](Browsing-and-Searching)
 - [Editing and resolving](Editing-and-Resolving)
 - [Projects and tags](Projects-and-Tags)
+- [Daily plan](Daily-Plan)
 - [Reports](Reports)
 - [Interactive archive](Interactive-Archive)
 

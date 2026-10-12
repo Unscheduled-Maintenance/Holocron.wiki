@@ -28,6 +28,8 @@ line, built on the same code (see
 | `p` `t` `y` | Filter by project, tag, type (type to narrow the list) |
 | `o` | Only open problems and follow-ups |
 | `r` | Choose a date range; `[` `]` step to the previous/next period |
+| `P` | Plan the next working day (see [Daily plan](Daily-Plan)) |
+| `Tab` | Focus the plan panel (`x` done, `e` edit) |
 | `R` | Generate a report (see below) |
 | `Ctrl+R` | Reload (after changes made from the CLI) |
 | `?` | Keyboard help |

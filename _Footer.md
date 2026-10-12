@@ -1,0 +1,1 @@
+[Holocron](https://github.com/Unscheduled-Maintenance/Holocron) · [Releases](https://github.com/Unscheduled-Maintenance/Holocron/releases) · [Issues](https://github.com/Unscheduled-Maintenance/Holocron/issues) · `holocron --help` describes the version you have installed.

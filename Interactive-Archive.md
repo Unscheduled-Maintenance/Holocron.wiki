@@ -24,12 +24,13 @@ line, built on the same code (see
 | `u` | Undo the last delete |
 | `m` | Report marks (space toggles, Enter applies) |
 | `x` | Resolve or reopen a problem or follow-up |
+| `X` | Resolve a problem or follow-up with a new entry that records what resolved it (see [Editing and resolving](Editing-and-Resolving#recording-how-something-was-resolved)) |
 | `/` | Search as you type (Enter keeps it, Esc cancels) |
 | `p` `t` `y` | Filter by project, tag, type (type to narrow the list) |
 | `o` | Only open problems and follow-ups |
 | `r` | Choose a date range; `[` `]` step to the previous/next period |
 | `P` | Plan the next working day (see [Daily plan](Daily-Plan)) |
-| `Tab` | Focus the plan panel (`x` done, `e` edit) |
+| `Tab` | Focus the plan panel (`x` done, `X` done with a new entry, `e` edit) |
 | `R` | Generate a report (see below) |
 | `Ctrl+R` | Reload (after changes made from the CLI) |
 | `?` | Keyboard help |

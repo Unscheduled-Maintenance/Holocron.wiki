@@ -34,7 +34,7 @@ comes. Nothing is rewritten at midnight.
 ## Finishing and carrying over
 
 Plan items are ordinary follow-ups: resolve them with `holocron resolve`, or
-`x` in the interactive archive (see
+`x` in the interactive archive (`X` records what finished it as a new entry; see
 [Editing and resolving](Editing-and-Resolving)).
 
 An item left unfinished when a new plan starts drops off the plan but stays

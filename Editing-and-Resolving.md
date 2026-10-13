@@ -53,9 +53,18 @@ entries, and it counts as completed work in the staff update and as a win in
 the one-on-one whatever its type.
 
 - `--resolves` is repeatable, so one entry can close several items.
-- It works with `holocron now` and `add --editor`.
+- It works with `holocron now` and `add --editor`. In the editor it fills in
+  the `resolves:` line, which you can also write yourself (`42, #43` or UIDs).
 - It refuses an item that is already resolved, and then nothing is saved.
 - `holocron resolve 42 --reopen` removes the link.
+- Only a new entry can resolve items. Editing an existing entry can't add or
+  change what it resolves.
+
+In the [interactive archive](Interactive-Archive), select the open item and
+press `X`. That opens a new entry with Resolves set to the item and its
+project filled in: write what resolved it and press `Ctrl+S`. The `A` form
+has the same Resolves field, so you can name several items there. If a
+reference is wrong, the form stays open with your text so you can fix it.
 
 ## Deleting
 
